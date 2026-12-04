@@ -1,0 +1,12 @@
+=== BINWALK SIGNATURE ===
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+15353046      0xEA44D6        MySQL MISAM index file Version 8
+30465361      0x1D0DD51       JBOOT STAG header, image id: 6, timestamp 0x926AF904, image size: 2357270472 bytes, image JBOOT checksum: 0x9132, header JBOOT checksum: 0xC856
+
+=== BINWALK ENTROPY ===
+
+DECIMAL       HEXADECIMAL     ENTROPY
+--------------------------------------------------------------------------------
+0             0x0             Rising entropy edge (0.996948)
